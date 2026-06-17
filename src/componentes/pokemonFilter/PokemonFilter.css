@@ -1,0 +1,44 @@
+.pokemon-filters {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 3rem;
+  flex-wrap: wrap;
+}
+
+.pokemon-filters__button {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+
+  padding: .7rem 1rem;
+
+  border-radius: 999px;
+
+  border: 1px solid rgba(255,255,255,.08);
+
+  background: #272f42;
+  text-shadow: 2px 2px 4px rgba(0,0,0,.8);
+  cursor: pointer;
+}
+
+.pokemon-filters__button.active {
+  background: linear-gradient(
+    135deg,
+    #3b82f6,
+    #2563eb
+  );
+
+  color: white;
+}
+
+.pokemon-filters__button--all { color: #d1d5db; border-color: #d1d5db; }
+.pokemon-filters__button--fire { color: #f97316; border-color: #f97316; }
+.pokemon-filters__button--water { color: #3b82f6; border-color: #3b82f6; }
+.pokemon-filters__button--grass { color: #22c55e; border-color: #22c55e; }
+.pokemon-filters__button--electric { color: #facc15; border-color: #facc15; }
+.pokemon-filters__button--psychic { color: #ec4899; border-color: #ec4899; }
+.pokemon-filters__button--ice { color: #67e8f9; border-color: #67e8f9; }
+.pokemon-filters__button--dragon { color: #8b5cf6; border-color: #8b5cf6; }
+.pokemon-filters__button--dark { color: #78716c; border-color: #78716c; }
+.pokemon-filters__button--fairy { color: #f9a8d4; border-color: #f9a8d4; }
