@@ -17,8 +17,8 @@ function Navbar() {
             />
           </div>
 
-          <div className="hero__content">
-            <span className="hero__content-title">Poké</span>pedia
+          <div className="navbar__content">
+            <span className="navbar__content-title">Poké</span>pedia
           </div>
         </div>
 

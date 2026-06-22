@@ -1,29 +1,28 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
 
-body{
-    font-family: 'Poppins', sans-serif;
+body {
+  font-family: "Poppins", sans-serif;
 }
 * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 .navbar {
   width: 100%;
-
+  background-color: #10131c;
   display: grid;
   grid-template-columns: auto 1fr auto;
-
+  
   align-items: center;
-
-  padding: .8rem 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 0.8rem 2rem;
 }
 
 .navbar__logo {
   display: flex;
   align-items: center;
-  gap: .5rem;
+  gap: 0.5rem;
 
   font-size: 1.4rem;
   font-weight: 700;
@@ -41,7 +40,7 @@ body{
   display: flex;
   justify-content: center;
   gap: 2rem;
-
+  color: #7f7676;
   list-style: none;
 }
 
@@ -59,26 +58,53 @@ body{
 
 .navbar__search-btn,
 .navbar__theme-btn {
-  border: none;
-  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  background: rgba(255, 255, 255, 0.06);
+
+  color: #d5cbcb;
+
+  width: 40px;
+  height: 40px;
+
+  border-radius: 12px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
   cursor: pointer;
 
-  font-size: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.navbar__search-btn:hover,
+.navbar__theme-btn:hover {
+  background: rgba(255, 255, 255, 0.12);
 }
 
 .navbar__login-btn {
   border: none;
   cursor: pointer;
 
-  padding: .8rem 1.2rem;
+  padding: 0.8rem 1.2rem;
   border-radius: 10px;
 
   color: white;
   font-weight: 600;
 
-  background: linear-gradient(
-    135deg,
-    #3b82f6,
-    #2563eb
-  );
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+}
+
+.navbar__content-title {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.navbar__content {
+  background: linear-gradient(135deg, #dadbdd, #d3d4d7);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: flex;
+  align-items: center;
 }

@@ -1,11 +1,18 @@
 import "./Hero.css";
 import SearchBar from "../searchBar/SearchBar";
 import PokemonFilter from "../pokemonFilter/PokemonFilter";
+import pokeball from "../../assets/img/pokeball.svg";
 
 function Hero() {
   return (
     <>
       <section className="hero">
+        <div className="hero__background"></div>
+        <div className="hero__pokeball">
+          <img src={pokeball} alt="" />
+
+
+        </div>
         <div className="hero__badge">
           <span className="hero__badge-dot"></span>
 
